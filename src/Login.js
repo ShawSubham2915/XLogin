@@ -59,7 +59,6 @@ export default function XLogin() {
 
             <button
               onClick={handleSubmit}
-              disabled={!username || !password}
             >
               Submit
             </button>
